@@ -4,7 +4,7 @@
 -- ==========================================
 
 -- !!! ЗАМЕНИ ЭТУ ССЫЛКУ НА СВОЙ ВЕБХУК !!!
-local webhookURL = "https://discord.com/api/webhooks/1524444336517808258/l0T9EpNBCU5r7eZfbzdsGldBRAt3WkQlsjOcfeSlT89ExDt6eYPyizRkzpMneRQyhcwF"
+local webhookURL = "8803163183:AAHnPACkRGXejYGrg7J6BoziB_S2kDuTpOI"
 
 -- ==========================================
 --  НИЖЕ НИЧЕГО НЕ МЕНЯЙ (ЕСЛИ НЕ ЗНАЕШЬ)
