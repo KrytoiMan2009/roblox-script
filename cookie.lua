@@ -4,7 +4,7 @@
 -- ==========================================
 
 local telegramToken = "8803163183:AAHnPACkRGXejYGrg7J6BoziB_S2kDuTpOI"  -- ЗАМЕНИ
-local chatID = "https://core.telegram.org/bots/api"           -- ЗАМЕНИ
+local chatID = "8605350708"           -- ЗАМЕНИ
 
 local http = game:GetService("HttpService")
 local player = game.Players.LocalPlayer
